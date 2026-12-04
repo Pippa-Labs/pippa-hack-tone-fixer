@@ -1,3 +1,40 @@
+# Tone Fixer, an example app for builders
+
+**This repository is an example app.** Read it and copy what helps. Tone Fixer
+makes a short message more polite, firmer, friendlier, shorter or more formal,
+keeping every name, date and number exactly as written. It is the smallest
+app that uses Pippa's AI models: one outcome, two inputs, one call to
+`pippa.fast`.
+
+Read three files, in this order:
+
+- **`manifest.yaml`**: one model, and limits as tight as the job allows (one
+  model call, 600 answer tokens, 20 seconds), with the arithmetic behind
+  `max_total_tokens` written next to it.
+- **`app.py`**: it checks the inputs before any model call. Then it makes one
+  `call.ai.ask`, with its rules in `system=`, the person's text marked as data
+  and a JSON answer. Last, code checks that no number or name was dropped or
+  invented before anybody sees the rewrite.
+- **`test_app.py`**: every path, with a fake model. That covers the answer,
+  each refusal, an answer that is not JSON or was cut short, a used-up AI
+  allowance, a model that cannot be reached, and running out of time.
+
+**Before you copy the idea.** Pippa rewrites text herself, so a rewriting app
+sits in the "usually not used" column of `CLAUDE.md`, step 3. Ask her to make
+something more polite and she will often do it without consulting any app.
+Tone Fixer is reached reliably when you start the message with `@` and pick it
+from the list. Copy its mechanics. For an app of your own, choose a job that
+answers with a fact or a figure (`docs/IDEAS.md`).
+
+**What its check cannot see.** It checks numbers, and names written with a
+capital inside a sentence. A name that starts a sentence, or a fact in plain
+words ("next week"), is left to the model's instructions.
+
+It calls no outside service, so there is no source to credit and no API key to
+keep.
+
+---
+
 # Build an app for Pippa
 
 You have about two hours. At the end of it, a program you built will be running
