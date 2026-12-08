@@ -16,10 +16,10 @@ manifest_version: 1
 # throws away the machine the code ran on when it finishes.
 persistence: none
 
-# The public name shown with the app: "by Example Apps" on the install screen,
+# The public name shown with the app: "by Orbit Lab" on the install screen,
 # in the list of apps and on every answer. A pseudonym, never a real name or
 # an email address. It does not decide who owns the app: the repository does.
-app_author_name: "Example Apps"
+app_author_name: "Orbit Lab"
 
 app:
   # Fixed by the repository's name, Pippa-Labs/pippa-hack-tone-fixer:
@@ -28,13 +28,13 @@ app:
   name: Tone Fixer
   # Three numbers. A draft can be pushed again under the same number; once a
   # version is submitted for review it is frozen, so change this first.
-  version: 0.1.0
+  version: 0.1.1
   # Written for someone deciding whether to install it: what it does and what
   # it sends anywhere. Pippa's routing reads only about the first sentence, so
   # the five tones come early. It must never contain the word "by": the badge
   # on every answer is parsed from "[via <name> <version> by <author name>]".
   summary: >-
-    Example app: makes a short message more polite, firmer, friendlier,
+    Makes a short message more polite, firmer, friendlier,
     shorter or more formal, keeping every name, date and number exactly as
     written. It sends only the message and the tone to Pippa's own AI model,
     once.

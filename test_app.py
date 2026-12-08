@@ -66,7 +66,7 @@ def ask(fake_model, inputs: dict, *replies, **options) -> Result:
 def test_the_manifest_declares_one_model_and_tight_limits():
     manifest = App().manifest
     assert manifest.app_id == "hack.tone_fixer"
-    assert manifest.summary.startswith("Example app:")
+    assert manifest.summary.startswith("Makes a short message")
     assert [outcome.id for outcome in manifest.outcomes] == ["tone.rewrite"]
     assert manifest.model_ids == ("pippa.fast",)
     limits = manifest.inference

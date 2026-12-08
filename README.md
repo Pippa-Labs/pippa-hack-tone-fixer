@@ -1,7 +1,6 @@
-# Tone Fixer, an example app for builders
+# Tone Fixer
 
-**This repository is an example app.** Read it and copy what helps. Tone Fixer
-makes a short message more polite, firmer, friendlier, shorter or more formal,
+**Tone Fixer** (`hack.tone_fixer`, by Orbit Lab) makes a short message more polite, firmer, friendlier, shorter or more formal,
 keeping every name, date and number exactly as written. It is the smallest
 app that uses Pippa's AI models: one outcome, two inputs, one call to
 `pippa.fast`.
